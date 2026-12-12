@@ -14,9 +14,13 @@
   "license": "ISC",
   "type": "commonjs",
   "scripts": {
+    "dev": "serve . -l 3000",
     "fetch": "node scripts/fetchProjects.js"
   },
   "dependencies": {
     "@sanity/client": "^7.24.0"
+  },
+  "devDependencies": {
+    "serve": "^14.2.8"
   }
 }

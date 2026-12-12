@@ -23,3 +23,8 @@ No framework, no build step — keep it that way.
 
 Publishing in Sanity triggers `.github/workflows/sync-sanity.yml`, which
 refreshes `projects.json` and redeploys. Manual: `npm run fetch`.
+
+## Preview locally
+
+`npm run dev` → http://localhost:3000 (handles `/work`-style URLs like GitHub Pages;
+VS Code Live Server does not).
