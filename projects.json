@@ -463,15 +463,15 @@
   {
     "_createdAt": "2026-07-21T08:08:15Z",
     "_id": "5ca75340-2a82-497e-a34d-5af11618c4a9",
-    "_rev": "6lC6EdqLuwxmjCN9IeNohB",
+    "_rev": "4CSw36gKrwCvt85jIegxXB",
     "_system": {
       "base": {
         "id": "5ca75340-2a82-497e-a34d-5af11618c4a9",
-        "rev": "6lC6EdqLuwxmjCN9IeKv4k"
+        "rev": "6lC6EdqLuwxmjCN9IeNohB"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-11-23T20:13:29Z",
+    "_updatedAt": "2026-12-12T14:31:58Z",
     "client": "RISD",
     "content": [
       {
@@ -548,7 +548,7 @@
     "index": 5,
     "slug": {
       "_type": "slug",
-      "current": "risd-yearbook-204"
+      "current": "risd-yearbook-2024"
     },
     "tags": [
       "#editorial design"
