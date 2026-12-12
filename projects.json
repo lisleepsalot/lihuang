@@ -1902,20 +1902,20 @@
   {
     "_createdAt": "2026-11-23T20:09:04Z",
     "_id": "cc5e5d0e-f33d-4214-beea-38d89c84fe7c",
-    "_rev": "4CSw36gKrwCvt85jIegkmr",
+    "_rev": "511Fanr5XoBW6hHWf6cw7S",
     "_system": {
       "base": {
         "id": "cc5e5d0e-f33d-4214-beea-38d89c84fe7c",
-        "rev": "6lC6EdqLuwxmjCN9IeNohB"
+        "rev": "4CSw36gKrwCvt85jIegkmr"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T14:26:09Z",
+    "_updatedAt": "2026-12-12T14:27:01Z",
     "content": null,
     "coverImage": {
       "asset": {
         "mimeType": "video/mp4",
-        "url": "https://cdn.sanity.io/files/91e2aldw/production/b4fed8ecf5ca8a16432b718ab868585b52cd4dd9.mp4"
+        "url": "https://cdn.sanity.io/files/91e2aldw/production/155770e49362ed9b95112448d0dfbfc24374e3d5.mp4"
       }
     },
     "heroImage": null,
