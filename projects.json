@@ -1353,15 +1353,15 @@
   {
     "_createdAt": "2026-07-21T22:37:03Z",
     "_id": "bd177a58-a417-4f3b-bb30-b2f251da6f3b",
-    "_rev": "511Fanr5XoBW6hHWf73rCI",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPDp0",
     "_system": {
       "base": {
         "id": "bd177a58-a417-4f3b-bb30-b2f251da6f3b",
-        "rev": "m1ITUD1BUCs0Q4UUdKKhN0"
+        "rev": "511Fanr5XoBW6hHWf73rCI"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:26:37Z",
+    "_updatedAt": "2026-12-12T16:29:53Z",
     "client": "Color and Surface RISD 2025",
     "content": [
       {
@@ -1499,7 +1499,7 @@
     "coverImage": {
       "asset": {
         "mimeType": "video/mp4",
-        "url": "https://cdn.sanity.io/files/91e2aldw/production/4ce9f911fbf834056c9802186b523d6baf0a00ed.mp4"
+        "url": "https://cdn.sanity.io/files/91e2aldw/production/3773aac0e1abc396f1bec918cbdd3f6e87844c0a.mp4"
       }
     },
     "credit": "Instructed by: Emily Rye",
