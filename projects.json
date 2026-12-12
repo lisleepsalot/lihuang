@@ -1090,15 +1090,15 @@
   {
     "_createdAt": "2026-12-12T16:34:34Z",
     "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
-    "_rev": "4CSw36gKrwCvt85jIf21d0",
+    "_rev": "4CSw36gKrwCvt85jIf25cz",
     "_system": {
       "base": {
         "id": "a74e9968-b000-40fb-a997-03263d7fe401",
-        "rev": "m1ITUD1BUCs0Q4UUdKVGiM"
+        "rev": "4CSw36gKrwCvt85jIf21d0"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T17:42:13Z",
+    "_updatedAt": "2026-12-12T17:43:08Z",
     "archived": false,
     "client": "Rhode Island School of Design",
     "content": [
@@ -1158,21 +1158,6 @@
         "type": "2-wide"
       },
       {
-        "_key": "06c7908fd4f4",
-        "_type": "contentBlock",
-        "image1": {
-          "asset": {
-            "mimeType": "image/jpeg",
-            "url": "https://cdn.sanity.io/files/91e2aldw/production/ee0628f1baf8ffcd045a58f5180fa8618e734af4.jpg"
-          }
-        },
-        "image2": null,
-        "mobileImage1": null,
-        "mobileImage2": null,
-        "name": "wire details",
-        "type": "wide"
-      },
-      {
         "_key": "f19b5948ca05",
         "_type": "contentBlock",
         "image1": {
@@ -1191,6 +1176,21 @@
         "mobileImage2": null,
         "name": "hand and wire controller side by side",
         "type": "2-wide"
+      },
+      {
+        "_key": "06c7908fd4f4",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/ee0628f1baf8ffcd045a58f5180fa8618e734af4.jpg"
+          }
+        },
+        "image2": null,
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "name": "wire details",
+        "type": "wide"
       },
       {
         "_key": "87606119e4bc",
