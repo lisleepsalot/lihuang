@@ -115,6 +115,13 @@ export default defineType({
           name: 'contentBlock',
           title: 'Content Block',
           fields: [
+            // Only for you in the Studio — a label so blocks are easy to tell
+            // apart and reorder. Never shown on the site.
+            defineField({
+              name: 'name',
+              title: 'Name (Studio only, e.g. "poster spread")',
+              type: 'string',
+            }),
             defineField({
               name: 'type',
               title: 'Layout Type',
@@ -160,8 +167,16 @@ export default defineType({
               options: {accept: 'image/*,video/*'},
             }),
           ],
+          // Shows the name in the Page Content list, with the layout underneath.
+          // Unnamed blocks fall back to just the layout, as before.
           preview: {
-            select: {title: 'type'},
+            select: {name: 'name', type: 'type'},
+            prepare({name, type}) {
+              return {
+                title: name || type || 'Untitled block',
+                subtitle: name ? type : undefined,
+              }
+            },
           },
         },
       ],
