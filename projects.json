@@ -2,7 +2,7 @@
   {
     "_createdAt": "2026-07-21T08:12:55Z",
     "_id": "11f324bf-4f90-4263-85dd-c646164151ef",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "11f324bf-4f90-4263-85dd-c646164151ef",
@@ -98,7 +98,7 @@
   {
     "_createdAt": "2026-07-21T08:12:29Z",
     "_id": "242528c8-f566-483b-a759-225b11d62cf3",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "242528c8-f566-483b-a759-225b11d62cf3",
@@ -312,7 +312,7 @@
   {
     "_createdAt": "2026-07-21T22:36:11Z",
     "_id": "3cdec798-18e8-4eb1-9f8f-99373d25fb06",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "3cdec798-18e8-4eb1-9f8f-99373d25fb06",
@@ -463,7 +463,7 @@
   {
     "_createdAt": "2026-07-21T08:08:15Z",
     "_id": "5ca75340-2a82-497e-a34d-5af11618c4a9",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "5ca75340-2a82-497e-a34d-5af11618c4a9",
@@ -471,7 +471,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:33:42Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "client": "RISD",
     "content": [
       {
@@ -545,7 +545,7 @@
         "url": "https://cdn.sanity.io/files/91e2aldw/production/983057e29ea41b0a7d4a7ecda12d61ddd5dd539b.png"
       }
     },
-    "index": 4,
+    "index": 15,
     "slug": {
       "_type": "slug",
       "current": "risd-yearbook-2024"
@@ -559,7 +559,7 @@
   {
     "_createdAt": "2026-07-21T22:35:39Z",
     "_id": "7b2443d6-9c34-44a7-b9eb-ebf199daedbe",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "7b2443d6-9c34-44a7-b9eb-ebf199daedbe",
@@ -680,7 +680,7 @@
   {
     "_createdAt": "2026-12-12T15:50:58Z",
     "_id": "7efd0e51-fc8f-44e2-b0c9-5548f2b1e82f",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "7efd0e51-fc8f-44e2-b0c9-5548f2b1e82f",
@@ -688,7 +688,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:33:42Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "archived": false,
     "content": null,
     "coverImage": {
@@ -698,7 +698,7 @@
       }
     },
     "heroImage": null,
-    "index": 3,
+    "index": 4,
     "slug": {
       "_type": "slug",
       "current": "happy-20267"
@@ -710,7 +710,7 @@
   {
     "_createdAt": "2026-07-21T08:15:38Z",
     "_id": "802b1d6b-9412-4ee1-89b2-7cfdb5bb4249",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "802b1d6b-9412-4ee1-89b2-7cfdb5bb4249",
@@ -825,7 +825,7 @@
   {
     "_createdAt": "2026-07-21T05:45:52Z",
     "_id": "87b94237-3ca0-4d50-a67f-8f94a400113b",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "87b94237-3ca0-4d50-a67f-8f94a400113b",
@@ -833,7 +833,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:33:42Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "client": "RISD",
     "content": [
       {
@@ -1075,7 +1075,7 @@
         "url": "https://cdn.sanity.io/files/91e2aldw/production/721f4b5fd88d4c15bf9b93bda8fa62edb0f138ad.jpg"
       }
     },
-    "index": 6,
+    "index": 7,
     "slug": {
       "_type": "slug",
       "current": "risd-commencement-2025"
@@ -1090,7 +1090,7 @@
   {
     "_createdAt": "2026-12-12T16:34:34Z",
     "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
-    "_rev": "4CSw36gKrwCvt85jIeu6hV",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "a74e9968-b000-40fb-a997-03263d7fe401",
@@ -1098,7 +1098,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:36:13Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "archived": false,
     "content": null,
     "coverImage": {
@@ -1108,12 +1108,13 @@
       }
     },
     "heroImage": null,
+    "index": 5,
     "webTitle": "What does Lorem Ipsum dream of becoming"
   },
   {
     "_createdAt": "2026-07-21T08:11:53Z",
     "_id": "b1579109-d01f-4336-87bf-9f4c48decbaa",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "b1579109-d01f-4336-87bf-9f4c48decbaa",
@@ -1376,7 +1377,7 @@
   {
     "_createdAt": "2026-07-21T22:37:03Z",
     "_id": "bd177a58-a417-4f3b-bb30-b2f251da6f3b",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "bd177a58-a417-4f3b-bb30-b2f251da6f3b",
@@ -1384,7 +1385,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:30:23Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "client": "Color and Surface RISD 2025",
     "content": [
       {
@@ -1533,7 +1534,7 @@
         "url": "https://cdn.sanity.io/files/91e2aldw/production/4496e7c106759e46bcd08efd1162f180ec252c25.mp4"
       }
     },
-    "index": 5,
+    "index": 3,
     "slug": {
       "_type": "slug",
       "current": "hope-and-anchor"
@@ -1548,7 +1549,7 @@
   {
     "_createdAt": "2026-07-21T08:08:46Z",
     "_id": "c55510b0-9460-4e1b-b770-17614faf1353",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "c55510b0-9460-4e1b-b770-17614faf1353",
@@ -1788,7 +1789,7 @@
   {
     "_createdAt": "2026-07-21T08:16:12Z",
     "_id": "c845062c-f722-4386-b117-b2e21f465cdd",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "c845062c-f722-4386-b117-b2e21f465cdd",
@@ -1926,7 +1927,7 @@
   {
     "_createdAt": "2026-07-21T08:14:44Z",
     "_id": "cae93248-9bcc-4897-8402-8f676f992ead",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "cae93248-9bcc-4897-8402-8f676f992ead",
@@ -1934,7 +1935,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:33:42Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "content": null,
     "coverImage": {
       "asset": {
@@ -1943,7 +1944,7 @@
       }
     },
     "heroImage": null,
-    "index": 7,
+    "index": 6,
     "slug": {
       "_type": "slug",
       "current": "lvma"
@@ -1955,7 +1956,7 @@
   {
     "_createdAt": "2026-11-23T20:09:04Z",
     "_id": "cc5e5d0e-f33d-4214-beea-38d89c84fe7c",
-    "_rev": "511Fanr5XoBW6hHWf74sfW",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "cc5e5d0e-f33d-4214-beea-38d89c84fe7c",
