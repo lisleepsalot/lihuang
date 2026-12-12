@@ -1090,15 +1090,15 @@
   {
     "_createdAt": "2026-12-12T16:34:34Z",
     "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
-    "_rev": "511Fanr5XoBW6hHWf7X5QE",
+    "_rev": "4CSw36gKrwCvt85jIf6IUN",
     "_system": {
       "base": {
         "id": "a74e9968-b000-40fb-a997-03263d7fe401",
-        "rev": "4CSw36gKrwCvt85jIf25cz"
+        "rev": "511Fanr5XoBW6hHWf7X5QE"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T18:12:07Z",
+    "_updatedAt": "2026-12-12T18:16:53Z",
     "archived": false,
     "client": "Rhode Island School of Design",
     "content": [
@@ -1223,6 +1223,20 @@
         "type": "wide"
       },
       {
+        "_key": "126114b84a30",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/597b5ff45a8007eaeffac12f26c8d681fedaa1e8.mp4"
+          }
+        },
+        "image2": null,
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "name": "plugin"
+      },
+      {
         "_key": "e3f9546dc0d7",
         "_type": "contentBlock",
         "image1": {
@@ -1241,6 +1255,20 @@
         "mobileImage2": null,
         "name": "NYT still",
         "type": "2-wide"
+      },
+      {
+        "_key": "f134eaa0e1ef",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/c497f336c423ac92f5d9289d443a200f9b622ddc.mp4"
+          }
+        },
+        "image2": null,
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "name": "amazon"
       },
       {
         "_key": "681e33169b2c",
