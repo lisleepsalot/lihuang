@@ -1090,15 +1090,15 @@
   {
     "_createdAt": "2026-12-12T16:34:34Z",
     "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
-    "_rev": "m1ITUD1BUCs0Q4UUdKVF2U",
+    "_rev": "m1ITUD1BUCs0Q4UUdKVGiM",
     "_system": {
       "base": {
         "id": "a74e9968-b000-40fb-a997-03263d7fe401",
-        "rev": "511Fanr5XoBW6hHWf7L42Y"
+        "rev": "m1ITUD1BUCs0Q4UUdKVF2U"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T17:27:04Z",
+    "_updatedAt": "2026-12-12T17:28:31Z",
     "archived": false,
     "client": "Rhode Island School of Design",
     "content": [
@@ -1114,7 +1114,7 @@
         "image2": {
           "asset": {
             "mimeType": "image/jpeg",
-            "url": "https://cdn.sanity.io/files/91e2aldw/production/08ecf670152b80f2d97046b17cbf5c3678a43aa8.jpg"
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/74e2ad7ab9715b52fa3ca1bd803d270cbc3f4f8a.jpg"
           }
         },
         "mobileImage1": null,
@@ -1218,7 +1218,7 @@
     "heroImage": {
       "asset": {
         "mimeType": "image/jpeg",
-        "url": "https://cdn.sanity.io/files/91e2aldw/production/70fed96f4ef3ac99f2469064959125a15da78f29.jpg"
+        "url": "https://cdn.sanity.io/files/91e2aldw/production/08ecf670152b80f2d97046b17cbf5c3678a43aa8.jpg"
       }
     },
     "index": 5,
