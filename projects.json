@@ -1088,6 +1088,18 @@
     "year": 2025
   },
   {
+    "_createdAt": "2026-12-12T16:34:34Z",
+    "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
+    "_rev": "511Fanr5XoBW6hHWf75Dc6",
+    "_type": "project",
+    "_updatedAt": "2026-12-12T16:34:51Z",
+    "archived": false,
+    "content": null,
+    "coverImage": null,
+    "heroImage": null,
+    "webTitle": "What does Lorem Ipsum dream of becoming"
+  },
+  {
     "_createdAt": "2026-07-21T08:11:53Z",
     "_id": "b1579109-d01f-4336-87bf-9f4c48decbaa",
     "_rev": "511Fanr5XoBW6hHWf74sfW",
