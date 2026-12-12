@@ -2,7 +2,7 @@
   {
     "_createdAt": "2026-07-21T08:12:55Z",
     "_id": "11f324bf-4f90-4263-85dd-c646164151ef",
-    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "11f324bf-4f90-4263-85dd-c646164151ef",
@@ -10,7 +10,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-11-23T20:17:02Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "client": "Typography 3 RISD 2023 Spring",
     "content": [
       {
@@ -25,7 +25,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "1cb6dcaf2952",
@@ -39,7 +39,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "d8ca02fa1fb0",
@@ -53,7 +53,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "b96544f79fee",
@@ -67,7 +67,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       }
     ],
     "coverImage": {
@@ -98,7 +98,7 @@
   {
     "_createdAt": "2026-07-21T08:12:29Z",
     "_id": "242528c8-f566-483b-a759-225b11d62cf3",
-    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "242528c8-f566-483b-a759-225b11d62cf3",
@@ -106,7 +106,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T15:51:59Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "client": "RISD Grad Type III ",
     "content": [
       {
@@ -126,7 +126,7 @@
         },
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "2-full-bleed"
+        "type": "2-wide"
       },
       {
         "_key": "d8b474b77dd0",
@@ -140,7 +140,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "421697e93d98",
@@ -154,7 +154,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "115fb81dd9f9",
@@ -168,7 +168,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "264f3d4ce5e9",
@@ -182,7 +182,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "0104c5e025ad",
@@ -196,7 +196,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "c8f9ea9a06ca",
@@ -210,7 +210,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "a3e3680d2c4d",
@@ -238,7 +238,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "be415bd3cc60",
@@ -252,7 +252,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "30a90a80ad47",
@@ -266,7 +266,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "ba1561ba539d",
@@ -280,7 +280,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       }
     ],
     "coverImage": {
@@ -341,7 +341,7 @@
   {
     "_createdAt": "2026-07-21T08:14:24Z",
     "_id": "51ac646f-1294-4e81-bbca-4eea2cdf690b",
-    "_rev": "2Yb0Yi4XxW3da64q9EiwL7",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "51ac646f-1294-4e81-bbca-4eea2cdf690b",
@@ -349,7 +349,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-11-23T20:16:24Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "archived": true,
     "client": "RISD Design Studio 4",
     "content": [
@@ -370,7 +370,7 @@
         },
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "2-full-bleed"
+        "type": "2-wide"
       },
       {
         "_key": "ebcf62762b0e",
@@ -384,7 +384,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "d11ca3561161",
@@ -398,7 +398,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "548ec9284fa7",
@@ -412,7 +412,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "8024e695d9b1",
@@ -431,7 +431,7 @@
         },
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "2-full-bleed"
+        "type": "2-wide"
       }
     ],
     "coverImage": {
@@ -463,7 +463,7 @@
   {
     "_createdAt": "2026-07-21T08:08:15Z",
     "_id": "5ca75340-2a82-497e-a34d-5af11618c4a9",
-    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "5ca75340-2a82-497e-a34d-5af11618c4a9",
@@ -471,7 +471,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:38:41Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "client": "RISD",
     "content": [
       {
@@ -486,7 +486,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "2b918a90f5ca",
@@ -500,7 +500,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "81be8f5669df",
@@ -514,7 +514,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "761d917f61b5",
@@ -528,7 +528,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       }
     ],
     "coverImage": {
@@ -559,7 +559,7 @@
   {
     "_createdAt": "2026-07-21T22:35:39Z",
     "_id": "7b2443d6-9c34-44a7-b9eb-ebf199daedbe",
-    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "7b2443d6-9c34-44a7-b9eb-ebf199daedbe",
@@ -567,7 +567,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-11-23T20:17:02Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "client": "RISD CTC",
     "content": [
       {
@@ -587,7 +587,7 @@
         },
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "2-full-bleed"
+        "type": "2-wide"
       },
       {
         "_key": "21698e3003cb",
@@ -601,7 +601,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "1591531ae8f4",
@@ -620,7 +620,7 @@
         },
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "2-full-bleed"
+        "type": "2-wide"
       },
       {
         "_key": "c242e4baac13",
@@ -634,7 +634,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "f848b290e87d",
@@ -710,7 +710,7 @@
   {
     "_createdAt": "2026-07-21T08:15:38Z",
     "_id": "802b1d6b-9412-4ee1-89b2-7cfdb5bb4249",
-    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "802b1d6b-9412-4ee1-89b2-7cfdb5bb4249",
@@ -718,7 +718,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:33:42Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "client": "RISD Grad Type Design 2024",
     "content": [
       {
@@ -738,7 +738,7 @@
         },
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "2-full-bleed"
+        "type": "2-wide"
       },
       {
         "_key": "2376daa9773d",
@@ -752,7 +752,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "4e372bc2bf76",
@@ -794,7 +794,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       }
     ],
     "coverImage": {
@@ -825,7 +825,7 @@
   {
     "_createdAt": "2026-07-21T05:45:52Z",
     "_id": "87b94237-3ca0-4d50-a67f-8f94a400113b",
-    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "87b94237-3ca0-4d50-a67f-8f94a400113b",
@@ -833,7 +833,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:38:41Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "client": "RISD",
     "content": [
       {
@@ -843,7 +843,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "11ba4db5f7ed",
@@ -871,7 +871,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "e526e95eaa34",
@@ -969,7 +969,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "0a4e25c82260",
@@ -997,7 +997,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "36b7276d0acd",
@@ -1090,7 +1090,7 @@
   {
     "_createdAt": "2026-12-12T16:34:34Z",
     "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
-    "_rev": "4CSw36gKrwCvt85jIf1lrB",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "a74e9968-b000-40fb-a997-03263d7fe401",
@@ -1098,7 +1098,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T17:37:51Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "archived": false,
     "client": "Rhode Island School of Design",
     "content": [
@@ -1190,7 +1190,7 @@
         "mobileImage1": null,
         "mobileImage2": null,
         "name": "hand and wire controller side by side",
-        "type": "2-full-bleed"
+        "type": "2-wide"
       },
       {
         "_key": "87606119e4bc",
@@ -1306,7 +1306,7 @@
   {
     "_createdAt": "2026-07-21T08:11:53Z",
     "_id": "b1579109-d01f-4336-87bf-9f4c48decbaa",
-    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "b1579109-d01f-4336-87bf-9f4c48decbaa",
@@ -1314,7 +1314,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:33:42Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "client": "Rhode Island School of Design",
     "content": [
       {
@@ -1343,7 +1343,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "8b0c9b6a3b6a",
@@ -1357,7 +1357,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "e7c849b33399",
@@ -1384,7 +1384,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "967903ed6272",
@@ -1398,7 +1398,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "2f3defe66b53",
@@ -1412,7 +1412,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "faae30c3d2bf",
@@ -1426,7 +1426,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "fbc8a498878d",
@@ -1440,7 +1440,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "01e76772af8f",
@@ -1454,7 +1454,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "3583024d1684",
@@ -1468,7 +1468,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "512dfb28a097",
@@ -1482,7 +1482,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "7b7b1689d0a9",
@@ -1496,7 +1496,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "21b771268e1b",
@@ -1510,7 +1510,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "f0db437c392b",
@@ -1569,7 +1569,7 @@
   {
     "_createdAt": "2026-07-21T22:37:03Z",
     "_id": "bd177a58-a417-4f3b-bb30-b2f251da6f3b",
-    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "bd177a58-a417-4f3b-bb30-b2f251da6f3b",
@@ -1577,7 +1577,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:38:41Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "client": "Color and Surface RISD 2025",
     "content": [
       {
@@ -1597,7 +1597,7 @@
         },
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "2-full-bleed"
+        "type": "2-wide"
       },
       {
         "_key": "fe3e0d7d6864",
@@ -1611,7 +1611,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "a1321ddfa3f4",
@@ -1625,7 +1625,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "2429c6764421",
@@ -1639,7 +1639,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "73838811c1fb",
@@ -1667,7 +1667,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "3b8954956725",
@@ -1681,7 +1681,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "c315456e6d25",
@@ -1695,7 +1695,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "39ca2d1e0f52",
@@ -1709,7 +1709,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       }
     ],
     "coverImage": {
@@ -1741,7 +1741,7 @@
   {
     "_createdAt": "2026-07-21T08:08:46Z",
     "_id": "c55510b0-9460-4e1b-b770-17614faf1353",
-    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "c55510b0-9460-4e1b-b770-17614faf1353",
@@ -1749,7 +1749,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-11-24T20:18:41Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "client": "Typography III RISD 2023 Fall",
     "content": [
       {
@@ -1764,7 +1764,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "267a4d38f645",
@@ -1778,7 +1778,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "a2f959ee36e9",
@@ -1806,7 +1806,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "f4af1ad61a44",
@@ -1820,7 +1820,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "aafd8daa3e6b",
@@ -1834,7 +1834,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "3d424d751ab9",
@@ -1848,7 +1848,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       }
     ],
     "coverImage": {
@@ -1879,7 +1879,7 @@
   {
     "_createdAt": "2026-07-21T08:13:21Z",
     "_id": "c8439c54-a43c-4c63-ab04-daf60860bb29",
-    "_rev": "ixs550XUI7pOsum5zDYut1",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "c8439c54-a43c-4c63-ab04-daf60860bb29",
@@ -1887,7 +1887,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-11-23T20:16:26Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "archived": true,
     "client": "RISD",
     "content": [
@@ -1903,7 +1903,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "9daaa11824a4",
@@ -1917,7 +1917,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "3d63ab54b372",
@@ -1936,7 +1936,7 @@
         },
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "2-full-bleed"
+        "type": "2-wide"
       },
       {
         "_key": "222763afd1fb",
@@ -1950,7 +1950,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       }
     ],
     "coverImage": {
@@ -1981,7 +1981,7 @@
   {
     "_createdAt": "2026-07-21T08:16:12Z",
     "_id": "c845062c-f722-4386-b117-b2e21f465cdd",
-    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
+    "_rev": "4CSw36gKrwCvt85jIf21d0",
     "_system": {
       "base": {
         "id": "c845062c-f722-4386-b117-b2e21f465cdd",
@@ -1989,7 +1989,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T15:51:59Z",
+    "_updatedAt": "2026-12-12T17:42:13Z",
     "client": "Grad Type III",
     "content": [
       {
@@ -2018,7 +2018,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "b004588a9a93",
@@ -2046,7 +2046,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       },
       {
         "_key": "0a6a518a8788",
@@ -2088,7 +2088,7 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
-        "type": "full-bleed"
+        "type": "wide"
       }
     ],
     "coverImage": {
