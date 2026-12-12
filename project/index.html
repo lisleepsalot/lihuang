@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Li Huang</title>
+    <script>
+        // Old links were project.html?slug=x (and briefly /project?slug=x).
+        // Project pages now live at /project/x, so forward there.
+        const slug = new URLSearchParams(window.location.search).get('slug');
+        window.location.replace(slug ? `/project/${encodeURIComponent(slug)}` : '/work');
+    </script>
+</head>
+<body></body>
+</html>
