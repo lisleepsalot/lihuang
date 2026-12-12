@@ -1,3 +1,18 @@
+// GitHub Pages serves /work as work.html, so links use the short form. Old
+// bookmarks to /work.html or /index.html still load; this just tidies the
+// address bar to /work or / without reloading the page.
+function stripHtmlFromUrl() {
+  const path = window.location.pathname;
+  if (!path.endsWith('.html')) return;
+
+  const cleanPath = path.endsWith('/index.html')
+    ? path.slice(0, -'index.html'.length)
+    : path.slice(0, -'.html'.length);
+  history.replaceState(null, '', cleanPath + window.location.search + window.location.hash);
+}
+
+stripHtmlFromUrl();
+
 // Shows the loading overlay immediately, animating "Loading..." until the
 // page finishes loading, then slides it away. The dot text is set
 // synchronously up front since setInterval's first tick doesn't fire until
@@ -31,7 +46,7 @@ function showLoadingOverlay(callback) {
     }, 1000); // match transition duration
   }
 
-  // Some pages (e.g. work.html) build their content asynchronously after
+  // Some pages (e.g. the work page) build their content asynchronously after
   // window's "load" event already fired, via a script that sets
   // window.__contentReadyPromise. Wait on it too, if present, so the overlay
   // doesn't reveal a page whose assets are still loading in the background.

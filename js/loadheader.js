@@ -1,5 +1,5 @@
 let headerHTML = `<div class="header-container header-name">
-                <p ><a href="index.html" class="header-text">Li Huang</a></p>
+                <p ><a href="/" class="header-text">Li Huang</a></p>
             </div>
             <div class="header-container">
                 <p id="current-datetime"></p>
@@ -7,9 +7,9 @@ let headerHTML = `<div class="header-container header-name">
             <div class="header-container header-utility-wrapper">
                 <button type="button" class="header-text menu-toggle" aria-label="Toggle menu">[...]</button>
                 <div class="header-utility">
-                    <a href="work.html" id="current-display" class="header-text nav-link">work</a>
-                    <a href="index.html" class="header-text nav-link">about</a>
-                    <a href="misc.html" class="header-text nav-link">misc</a>
+                    <a href="/work" id="current-display" class="header-text nav-link">work</a>
+                    <a href="/" class="header-text nav-link">about</a>
+                    <a href="/misc" class="header-text nav-link">misc</a>
                 </div>
             </div>`
 

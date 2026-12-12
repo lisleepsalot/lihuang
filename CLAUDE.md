@@ -14,6 +14,7 @@ No framework, no build step — keep it that way.
 
 - Each page loads `general.css` + its own CSS file.
 - Match the existing look: black/white, `Heap` font at 12px, dashed border on hover.
+- Link pages without `.html`: `/`, `/work`, `/project?slug=…`.
 - Escape CMS text with `escapeHtml()` before putting it in HTML.
 - Keep images under ~500 KB.
 

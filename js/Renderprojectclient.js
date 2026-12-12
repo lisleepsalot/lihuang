@@ -83,8 +83,8 @@ export function buildProjectFooterHTML(prevProject, nextProject) {
 
   return `
     <div class="project-footer">
-      <a class="header-text project-footer-prev" href="project.html?slug=${encodeURIComponent(prevSlug)}">← ${escapeHtml(prevProject.webTitle)}</a>
-      <a class="header-text project-footer-home" href="work.html">return home</a>
-      <a class="header-text project-footer-next" href="project.html?slug=${encodeURIComponent(nextSlug)}">${escapeHtml(nextProject.webTitle)} →</a>
+      <a class="header-text project-footer-prev" href="/project?slug=${encodeURIComponent(prevSlug)}">← ${escapeHtml(prevProject.webTitle)}</a>
+      <a class="header-text project-footer-home" href="/work">return home</a>
+      <a class="header-text project-footer-next" href="/project?slug=${encodeURIComponent(nextSlug)}">${escapeHtml(nextProject.webTitle)} →</a>
     </div>`
 }

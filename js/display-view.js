@@ -139,7 +139,7 @@ function goToProject(project) {
     if (project.url) {
         window.open(project.url, '_blank', 'noopener,noreferrer');
     } else if (project.slug) {
-        navigateWithTransition(`project.html?slug=${encodeURIComponent(project.slug)}`);
+        navigateWithTransition(`/project?slug=${encodeURIComponent(project.slug)}`);
     }
 }
 
