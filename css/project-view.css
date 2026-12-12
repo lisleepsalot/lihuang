@@ -100,14 +100,6 @@ body {
     transform: translateY(0);
 }
 
-.content-block--full-bleed,
-.content-block--2-full-bleed {
-    height: auto;
-    margin-left: auto;
-    margin-right: auto;
-    gap: 24px;
-}
-
 .content-block--wide,
 .content-block--2-wide {
     height: auto;
@@ -125,7 +117,6 @@ body {
     gap: 24px;
 }
 
-.content-block--full-bleed,
 .content-block--wide,
 .content-block--small {
     flex-direction: column;
@@ -151,8 +142,14 @@ body {
     filter: blur(0);
 }
 
-.content-block--2-full-bleed img,
-.content-block--2-full-bleed video,
+/* Side by side: two equal columns, each image filling its column's width at
+   its own aspect ratio, top-aligned. Without flex-start the row stretches
+   the shorter image to the taller one's height. */
+.content-block--2-wide,
+.content-block--2-small {
+    align-items: flex-start;
+}
+
 .content-block--2-wide img,
 .content-block--2-wide video,
 .content-block--2-small img,

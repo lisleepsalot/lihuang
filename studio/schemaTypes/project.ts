@@ -128,10 +128,8 @@ export default defineType({
               type: 'string',
               options: {
                 list: [
-                  {title: 'Full Bleed', value: 'full-bleed'},
                   {title: 'Wide', value: 'wide'},
                   {title: 'Small', value: 'small'},
-                  {title: '2 Full Bleed (side by side)', value: '2-full-bleed'},
                   {title: '2 Wide (side by side)', value: '2-wide'},
                   {title: '2 Small (side by side)', value: '2-small'},
                 ],

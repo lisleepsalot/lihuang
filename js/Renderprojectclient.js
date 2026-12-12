@@ -28,13 +28,21 @@ function renderMediaSlot(desktopItem, mobileItem) {
   return desktopTag + mobileTag
 }
 
+// Full-bleed layouts were merged into wide. Sanity content was migrated, but
+// this keeps any block that still carries an old name rendering correctly.
+const LAYOUT_ALIASES = {'full-bleed': 'wide', '2-full-bleed': '2-wide'}
+const LAYOUTS = ['wide', 'small', '2-wide', '2-small']
+
 // Renders one content block into a div carrying its layout type as a class name.
 function renderContentBlock(block) {
   const slot1 = renderMediaSlot(block.image1, block.mobileImage1)
   const slot2 = renderMediaSlot(block.image2, block.mobileImage2)
+  const aliased = LAYOUT_ALIASES[block.type] || block.type
+  const fallback = block.image2 ? '2-wide' : 'wide' // layout left unset in Sanity
+  const layout = LAYOUTS.includes(aliased) ? aliased : fallback
 
   return `
-    <div class="content-block content-block--${block.type}">
+    <div class="content-block content-block--${layout}">
       ${slot1}
       ${slot2}
     </div>`
