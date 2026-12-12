@@ -1090,18 +1090,85 @@
   {
     "_createdAt": "2026-12-12T16:34:34Z",
     "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
-    "_rev": "m1ITUD1BUCs0Q4UUdKUafC",
+    "_rev": "511Fanr5XoBW6hHWf7L42Y",
     "_system": {
       "base": {
         "id": "a74e9968-b000-40fb-a997-03263d7fe401",
-        "rev": "511Fanr5XoBW6hHWf7IX5y"
+        "rev": "m1ITUD1BUCs0Q4UUdKUafC"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T17:11:49Z",
+    "_updatedAt": "2026-12-12T17:19:14Z",
     "archived": false,
     "client": "Rhode Island School of Design",
-    "content": null,
+    "content": [
+      {
+        "_key": "69244fb21353",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/7654bd95a202c4150a2454b9a07a5911892864de.jpg"
+          }
+        },
+        "image2": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/08ecf670152b80f2d97046b17cbf5c3678a43aa8.jpg"
+          }
+        },
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "type": "2-wide"
+      },
+      {
+        "_key": "1dbc98905bd4",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/70fed96f4ef3ac99f2469064959125a15da78f29.jpg"
+          }
+        },
+        "image2": null,
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "type": "wide"
+      },
+      {
+        "_key": "a0191fc300a8",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/b84286ba7d972d7c640338843efb68607cb61400.mp4"
+          }
+        },
+        "image2": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/f0cf1fd2e7ee3e61e806a33dab4380a093d51890.mp4"
+          }
+        },
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "type": "2-wide"
+      },
+      {
+        "_key": "a7e05bc979fe",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/ee0628f1baf8ffcd045a58f5180fa8618e734af4.jpg"
+          }
+        },
+        "image2": null,
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "type": "wide"
+      }
+    ],
     "coverImage": {
       "asset": {
         "mimeType": "image/jpeg",
@@ -1112,7 +1179,7 @@
     "heroImage": {
       "asset": {
         "mimeType": "image/jpeg",
-        "url": "https://cdn.sanity.io/files/91e2aldw/production/08ecf670152b80f2d97046b17cbf5c3678a43aa8.jpg"
+        "url": "https://cdn.sanity.io/files/91e2aldw/production/70fed96f4ef3ac99f2469064959125a15da78f29.jpg"
       }
     },
     "index": 5,
