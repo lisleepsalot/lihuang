@@ -678,6 +678,29 @@
     "year": 2024
   },
   {
+    "_createdAt": "2026-12-12T15:50:58Z",
+    "_id": "7efd0e51-fc8f-44e2-b0c9-5548f2b1e82f",
+    "_rev": "m1ITUD1BUCs0Q4UUdKKg3O",
+    "_type": "project",
+    "_updatedAt": "2026-12-12T15:51:34Z",
+    "archived": false,
+    "content": null,
+    "coverImage": {
+      "asset": {
+        "mimeType": "image/png",
+        "url": "https://cdn.sanity.io/files/91e2aldw/production/d791cfe7be6a2547958acb681cb5d8c7edcb220d.png"
+      }
+    },
+    "heroImage": null,
+    "slug": {
+      "_type": "slug",
+      "current": "happy-20267"
+    },
+    "url": "https://lisleepsalot.github.io/happy20267/expand.html",
+    "webTitle": "Happy 20267",
+    "year": 2026
+  },
+  {
     "_createdAt": "2026-07-21T08:15:38Z",
     "_id": "802b1d6b-9412-4ee1-89b2-7cfdb5bb4249",
     "_rev": "6lC6EdqLuwxmjCN9IeNohB",
