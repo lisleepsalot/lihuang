@@ -1090,15 +1090,15 @@
   {
     "_createdAt": "2026-12-12T16:34:34Z",
     "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
-    "_rev": "m1ITUD1BUCs0Q4UUdKVGiM",
+    "_rev": "4CSw36gKrwCvt85jIf1lrB",
     "_system": {
       "base": {
         "id": "a74e9968-b000-40fb-a997-03263d7fe401",
-        "rev": "m1ITUD1BUCs0Q4UUdKVF2U"
+        "rev": "m1ITUD1BUCs0Q4UUdKVGiM"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T17:28:31Z",
+    "_updatedAt": "2026-12-12T17:37:51Z",
     "archived": false,
     "client": "Rhode Island School of Design",
     "content": [
@@ -1206,6 +1206,80 @@
         "mobileImage2": null,
         "name": "controller and laptop",
         "type": "wide"
+      },
+      {
+        "_key": "f0918a2aa4f9",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/43180a3678163e7a3de5b25f4d768087f5e9b8af.mp4"
+          }
+        },
+        "image2": null,
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "name": "NYT",
+        "type": "wide"
+      },
+      {
+        "_key": "e3f9546dc0d7",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "image/png",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/fd00a2b24673c13e3a8021f37ed061c4615a54a4.png"
+          }
+        },
+        "image2": {
+          "asset": {
+            "mimeType": "image/png",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/01be40a6bf71064f599ac7bb2bd65de57f79937a.png"
+          }
+        },
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "name": "NYT still",
+        "type": "2-wide"
+      },
+      {
+        "_key": "681e33169b2c",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/2328cb829102b3bf7a33057d62e084c01b793f7c.mp4"
+          }
+        },
+        "image2": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/f005853b0203d8a816f506032be27bb16b915bd3.mp4"
+          }
+        },
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "name": "wiki _ youtube side by side",
+        "type": "2-wide"
+      },
+      {
+        "_key": "ab22adaad6a0",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/4cf2f13b76b95b902ee2b67f7a15e8624088dca9.mp4"
+          }
+        },
+        "image2": {
+          "asset": {
+            "mimeType": "image/png",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/c62a2bbdfd9a9f46079a9643736aa367961e18f7.png"
+          }
+        },
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "name": "plug in info"
       }
     ],
     "coverImage": {
