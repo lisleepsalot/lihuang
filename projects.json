@@ -1090,15 +1090,15 @@
   {
     "_createdAt": "2026-12-12T16:34:34Z",
     "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
-    "_rev": "511Fanr5XoBW6hHWf7L42Y",
+    "_rev": "m1ITUD1BUCs0Q4UUdKVF2U",
     "_system": {
       "base": {
         "id": "a74e9968-b000-40fb-a997-03263d7fe401",
-        "rev": "m1ITUD1BUCs0Q4UUdKUafC"
+        "rev": "511Fanr5XoBW6hHWf7L42Y"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T17:19:14Z",
+    "_updatedAt": "2026-12-12T17:27:04Z",
     "archived": false,
     "client": "Rhode Island School of Design",
     "content": [
@@ -1119,10 +1119,11 @@
         },
         "mobileImage1": null,
         "mobileImage2": null,
+        "name": "elevator side by side",
         "type": "2-wide"
       },
       {
-        "_key": "1dbc98905bd4",
+        "_key": "83c20874a251",
         "_type": "contentBlock",
         "image1": {
           "asset": {
@@ -1133,10 +1134,11 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
+        "name": "controller",
         "type": "wide"
       },
       {
-        "_key": "a0191fc300a8",
+        "_key": "58772b08960d",
         "_type": "contentBlock",
         "image1": {
           "asset": {
@@ -1152,10 +1154,11 @@
         },
         "mobileImage1": null,
         "mobileImage2": null,
+        "name": "controller interface side by side",
         "type": "2-wide"
       },
       {
-        "_key": "a7e05bc979fe",
+        "_key": "06c7908fd4f4",
         "_type": "contentBlock",
         "image1": {
           "asset": {
@@ -1166,6 +1169,42 @@
         "image2": null,
         "mobileImage1": null,
         "mobileImage2": null,
+        "name": "wire details",
+        "type": "wide"
+      },
+      {
+        "_key": "f19b5948ca05",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/2ce06bdc92d59d69fc500fc0b55f2d0b4bf2add5.jpg"
+          }
+        },
+        "image2": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/3d7c060e9b58c19d1ed357c2471572b51713a7d6.jpg"
+          }
+        },
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "name": "hand and wire controller side by side",
+        "type": "2-full-bleed"
+      },
+      {
+        "_key": "87606119e4bc",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/d7618a3552433435bcb762ce849db2c50d8610ac.mp4"
+          }
+        },
+        "image2": null,
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "name": "controller and laptop",
         "type": "wide"
       }
     ],
