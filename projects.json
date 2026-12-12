@@ -1090,15 +1090,15 @@
   {
     "_createdAt": "2026-12-12T16:34:34Z",
     "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
-    "_rev": "511Fanr5XoBW6hHWf7IX5y",
+    "_rev": "m1ITUD1BUCs0Q4UUdKUafC",
     "_system": {
       "base": {
         "id": "a74e9968-b000-40fb-a997-03263d7fe401",
-        "rev": "4CSw36gKrwCvt85jIewzgH"
+        "rev": "511Fanr5XoBW6hHWf7IX5y"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T17:09:40Z",
+    "_updatedAt": "2026-12-12T17:11:49Z",
     "archived": false,
     "client": "Rhode Island School of Design",
     "content": null,
@@ -1108,7 +1108,7 @@
         "url": "https://cdn.sanity.io/files/91e2aldw/production/08ecf670152b80f2d97046b17cbf5c3678a43aa8.jpg"
       }
     },
-    "description": "Li Huang’s Degree Project where Lorem Ipsum gets to tweak a little bit. It’s a growing archive of experiments that ask: what if placeholders weren’t just waiting for designer's hand but actually wanted to become something?\net, consectetur adipiscing elit. Aliquam in sapien ac enim fringilla ultrices.",
+    "description": "Li Huang’s Degree Project where Lorem Ipsum gets to tweak a little bit. It’s a growing archive of experiments that ask: what if placeholders weren’t just waiting for designer's hand but actually wanted to become something?\net, consectetur adipiscing elit. Aliquam in sapien ac enim fringilla ultrices....asdfasdfasdfasdijfadisjfaksd",
     "heroImage": {
       "asset": {
         "mimeType": "image/jpeg",
