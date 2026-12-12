@@ -2,7 +2,7 @@
   {
     "_createdAt": "2026-07-21T08:12:55Z",
     "_id": "11f324bf-4f90-4263-85dd-c646164151ef",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "11f324bf-4f90-4263-85dd-c646164151ef",
@@ -98,7 +98,7 @@
   {
     "_createdAt": "2026-07-21T08:12:29Z",
     "_id": "242528c8-f566-483b-a759-225b11d62cf3",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "242528c8-f566-483b-a759-225b11d62cf3",
@@ -312,7 +312,7 @@
   {
     "_createdAt": "2026-07-21T22:36:11Z",
     "_id": "3cdec798-18e8-4eb1-9f8f-99373d25fb06",
-    "_rev": "m1ITUD1BUCs0Q4UUdKN90o",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "3cdec798-18e8-4eb1-9f8f-99373d25fb06",
@@ -320,7 +320,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:06:34Z",
+    "_updatedAt": "2026-12-12T16:33:26Z",
     "content": null,
     "coverImage": {
       "asset": {
@@ -329,7 +329,7 @@
       }
     },
     "heroImage": null,
-    "index": 3,
+    "index": 2,
     "slug": {
       "_type": "slug",
       "current": "here-for-now"
@@ -463,7 +463,7 @@
   {
     "_createdAt": "2026-07-21T08:08:15Z",
     "_id": "5ca75340-2a82-497e-a34d-5af11618c4a9",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "5ca75340-2a82-497e-a34d-5af11618c4a9",
@@ -471,7 +471,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T14:31:58Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "client": "RISD",
     "content": [
       {
@@ -545,7 +545,7 @@
         "url": "https://cdn.sanity.io/files/91e2aldw/production/983057e29ea41b0a7d4a7ecda12d61ddd5dd539b.png"
       }
     },
-    "index": 5,
+    "index": 15,
     "slug": {
       "_type": "slug",
       "current": "risd-yearbook-2024"
@@ -559,7 +559,7 @@
   {
     "_createdAt": "2026-07-21T22:35:39Z",
     "_id": "7b2443d6-9c34-44a7-b9eb-ebf199daedbe",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "7b2443d6-9c34-44a7-b9eb-ebf199daedbe",
@@ -680,7 +680,7 @@
   {
     "_createdAt": "2026-12-12T15:50:58Z",
     "_id": "7efd0e51-fc8f-44e2-b0c9-5548f2b1e82f",
-    "_rev": "m1ITUD1BUCs0Q4UUdKOFtO",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "7efd0e51-fc8f-44e2-b0c9-5548f2b1e82f",
@@ -688,7 +688,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T16:11:31Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "archived": false,
     "content": null,
     "coverImage": {
@@ -698,7 +698,7 @@
       }
     },
     "heroImage": null,
-    "index": 8,
+    "index": 4,
     "slug": {
       "_type": "slug",
       "current": "happy-20267"
@@ -710,7 +710,7 @@
   {
     "_createdAt": "2026-07-21T08:15:38Z",
     "_id": "802b1d6b-9412-4ee1-89b2-7cfdb5bb4249",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "802b1d6b-9412-4ee1-89b2-7cfdb5bb4249",
@@ -718,7 +718,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-11-23T20:08:23Z",
+    "_updatedAt": "2026-12-12T16:33:42Z",
     "client": "RISD Grad Type Design 2024",
     "content": [
       {
@@ -825,7 +825,7 @@
   {
     "_createdAt": "2026-07-21T05:45:52Z",
     "_id": "87b94237-3ca0-4d50-a67f-8f94a400113b",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "87b94237-3ca0-4d50-a67f-8f94a400113b",
@@ -833,7 +833,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-11-24T04:39:29Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "client": "RISD",
     "content": [
       {
@@ -1088,9 +1088,112 @@
     "year": 2025
   },
   {
+    "_createdAt": "2026-12-12T16:34:34Z",
+    "_id": "a74e9968-b000-40fb-a997-03263d7fe401",
+    "_rev": "4CSw36gKrwCvt85jIewzgH",
+    "_system": {
+      "base": {
+        "id": "a74e9968-b000-40fb-a997-03263d7fe401",
+        "rev": "4CSw36gKrwCvt85jIevxqc"
+      }
+    },
+    "_type": "project",
+    "_updatedAt": "2026-12-12T17:02:32Z",
+    "archived": false,
+    "client": "Rhode Island School of Design",
+    "content": [
+      {
+        "_key": "83f3fa139808",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/74e2ad7ab9715b52fa3ca1bd803d270cbc3f4f8a.jpg"
+          }
+        },
+        "image2": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/7654bd95a202c4150a2454b9a07a5911892864de.jpg"
+          }
+        },
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "type": "wide"
+      },
+      {
+        "_key": "96eef23e8477",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/70fed96f4ef3ac99f2469064959125a15da78f29.jpg"
+          }
+        },
+        "image2": null,
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "type": "wide"
+      },
+      {
+        "_key": "a72a812ef9ce",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "image/jpeg",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/5315c1f995c2626ff796819c9621d66b727ea1f4.jpg"
+          }
+        },
+        "image2": null,
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "type": "wide"
+      },
+      {
+        "_key": "b5329974415b",
+        "_type": "contentBlock",
+        "image1": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/cbbb8f75e91782e56b3cc16ab024b42ae1d21613.mp4"
+          }
+        },
+        "image2": {
+          "asset": {
+            "mimeType": "video/mp4",
+            "url": "https://cdn.sanity.io/files/91e2aldw/production/f0cf1fd2e7ee3e61e806a33dab4380a093d51890.mp4"
+          }
+        },
+        "mobileImage1": null,
+        "mobileImage2": null,
+        "type": "full-bleed"
+      }
+    ],
+    "coverImage": {
+      "asset": {
+        "mimeType": "image/jpeg",
+        "url": "https://cdn.sanity.io/files/91e2aldw/production/08ecf670152b80f2d97046b17cbf5c3678a43aa8.jpg"
+      }
+    },
+    "description": "Li Huang’s Degree Project where Lorem Ipsum gets to tweak a little bit. It’s a growing archive of experiments that ask: what if placeholders weren’t just waiting for designer's hand but actually wanted to become something?\net, consectetur adipiscing elit. Aliquam in sapien ac enim fringilla ultrices.",
+    "heroImage": {
+      "asset": {
+        "mimeType": "image/jpeg",
+        "url": "https://cdn.sanity.io/files/91e2aldw/production/08ecf670152b80f2d97046b17cbf5c3678a43aa8.jpg"
+      }
+    },
+    "index": 5,
+    "slug": {
+      "_type": "slug",
+      "current": "what-does-lorem-ipsum-dream-of-becoming"
+    },
+    "webTitle": "What does Lorem Ipsum dream of becoming",
+    "year": 2025
+  },
+  {
     "_createdAt": "2026-07-21T08:11:53Z",
     "_id": "b1579109-d01f-4336-87bf-9f4c48decbaa",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "b1579109-d01f-4336-87bf-9f4c48decbaa",
@@ -1098,7 +1201,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-11-23T20:13:45Z",
+    "_updatedAt": "2026-12-12T16:33:42Z",
     "client": "Rhode Island School of Design",
     "content": [
       {
@@ -1339,7 +1442,7 @@
         "url": "https://cdn.sanity.io/files/91e2aldw/production/a6b26af980f519e05ff20bea9c1fa1de87e8c779.jpg"
       }
     },
-    "index": 6,
+    "index": 8,
     "slug": {
       "_type": "slug",
       "current": "risd-yearbook-2025"
@@ -1353,15 +1456,15 @@
   {
     "_createdAt": "2026-07-21T22:37:03Z",
     "_id": "bd177a58-a417-4f3b-bb30-b2f251da6f3b",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "bd177a58-a417-4f3b-bb30-b2f251da6f3b",
-        "rev": "sZKM7OASV5aNDEZKfNCDgu"
+        "rev": "511Fanr5XoBW6hHWf73rCI"
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T15:52:08Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "client": "Color and Surface RISD 2025",
     "content": [
       {
@@ -1498,8 +1601,8 @@
     ],
     "coverImage": {
       "asset": {
-        "mimeType": "image/jpeg",
-        "url": "https://cdn.sanity.io/files/91e2aldw/production/0a6f0e9a0535860af0d6fc644de1f29a7c97ff96.jpg"
+        "mimeType": "video/mp4",
+        "url": "https://cdn.sanity.io/files/91e2aldw/production/3773aac0e1abc396f1bec918cbdd3f6e87844c0a.mp4"
       }
     },
     "credit": "Instructed by: Emily Rye",
@@ -1510,7 +1613,7 @@
         "url": "https://cdn.sanity.io/files/91e2aldw/production/4496e7c106759e46bcd08efd1162f180ec252c25.mp4"
       }
     },
-    "index": 4,
+    "index": 3,
     "slug": {
       "_type": "slug",
       "current": "hope-and-anchor"
@@ -1525,7 +1628,7 @@
   {
     "_createdAt": "2026-07-21T08:08:46Z",
     "_id": "c55510b0-9460-4e1b-b770-17614faf1353",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "c55510b0-9460-4e1b-b770-17614faf1353",
@@ -1765,7 +1868,7 @@
   {
     "_createdAt": "2026-07-21T08:16:12Z",
     "_id": "c845062c-f722-4386-b117-b2e21f465cdd",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "c845062c-f722-4386-b117-b2e21f465cdd",
@@ -1903,7 +2006,7 @@
   {
     "_createdAt": "2026-07-21T08:14:44Z",
     "_id": "cae93248-9bcc-4897-8402-8f676f992ead",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "cae93248-9bcc-4897-8402-8f676f992ead",
@@ -1911,7 +2014,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-11-23T20:13:45Z",
+    "_updatedAt": "2026-12-12T16:38:41Z",
     "content": null,
     "coverImage": {
       "asset": {
@@ -1920,7 +2023,7 @@
       }
     },
     "heroImage": null,
-    "index": 1,
+    "index": 6,
     "slug": {
       "_type": "slug",
       "current": "lvma"
@@ -1932,7 +2035,7 @@
   {
     "_createdAt": "2026-11-23T20:09:04Z",
     "_id": "cc5e5d0e-f33d-4214-beea-38d89c84fe7c",
-    "_rev": "m1ITUD1BUCs0Q4UUdKKhN0",
+    "_rev": "m1ITUD1BUCs0Q4UUdKPqKY",
     "_system": {
       "base": {
         "id": "cc5e5d0e-f33d-4214-beea-38d89c84fe7c",
@@ -1940,7 +2043,7 @@
       }
     },
     "_type": "project",
-    "_updatedAt": "2026-12-12T14:27:01Z",
+    "_updatedAt": "2026-12-12T16:33:42Z",
     "content": null,
     "coverImage": {
       "asset": {
@@ -1949,7 +2052,7 @@
       }
     },
     "heroImage": null,
-    "index": 2,
+    "index": 1,
     "url": "https://makeplaylist.link/",
     "webTitle": "makeplaylist.link"
   }
