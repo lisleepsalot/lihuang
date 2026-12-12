@@ -1,65 +1,11 @@
 
 const PARALLAX_ENABLED = false;
 
-const PLACEHOLDER_WORDS = [
-    '(placeholder)', '(lorem ipsum)', '(block)', '(empty)', '(coming soon)',
-     '(tbd)', '(filler)', '(n/a)'
-];
-
-// Picks a random word for a placeholder cell.
-function randomPlaceholderWord() {
-    return PLACEHOLDER_WORDS[Math.floor(Math.random() * PLACEHOLDER_WORDS.length)];
-}
-
-const PLACEHOLDER_ASCII = [
-    // patterns
-    '# # # # # # # #\n # # # # # # # \n# # # # # # # #\n # # # # # # # ',
-    '+-+-+-+-+-+-+-+\n| | | | | | | |\n+-+-+-+-+-+-+-+\n| | | | | | | |',
-    'xxxxxxxxxxxxxxx\nx   x   x   x  \nxxxxxxxxxxxxxxx\nx   x   x   x  ',
-    '/ / / / / / / /\n/ / / / / / / /\n/ / / / / / / /',
-    '+--+--+--+--+\n|  |  |  |  |\n+--+--+--+--+\n   |  |  |  |',
-    '_/\\_/\\_/\\_/\\_/\\\n\\_/\\_/\\_/\\_/\\_/\n_/\\_/\\_/\\_/\\_/\\',
-    '- . - . - . - .\n. - . - . - . -\n- . - . - . - .',
-    '<><><><><><><><\n><><><><><><><>\n<><><><><><><><',
-    '| | | | | | | |\n|-|-|-|-|-|-|-|\n| | | | | | | |\n|-|-|-|-|-|-|-|',
-    // illustrative
-    '   +------+\n  /      /|\n +------+ |\n |      |/',
-    '       |\n       |\n   ----+--->',
-    '   \\   |   /\n    \\  |  /\n-----*-----\n    /  |  \\',
-    '      /\\\n     /  \\\n    /____\\',
-    '    /\\\n   /  \\\n  /____\\\n  |    |',
-    '  ______\n /      \\\n|________|',
-    '  .-""""-.\n /        \\\n    ||\n    ||',
-    '_____________\n|           |\n|__|     |__|',
-    ' ___________\n|\\         /|\n| \\       / |\n|__\\_____/__|'
-];
-
-// Picks a random 2-3 line ASCII art snippet for a placeholder cell.
-function randomPlaceholderAscii() {
-    return PLACEHOLDER_ASCII[Math.floor(Math.random() * PLACEHOLDER_ASCII.length)];
-}
-
-// Builds the ascii-art-over-word content for one placeholder cell.
+// Label for the empty cells that fill out the spiral around the projects.
 function buildPlaceholderContent() {
-    const wrapper = document.createElement('div');
-    wrapper.style.display = 'flex';
-    wrapper.style.flexDirection = 'column';
-    wrapper.style.alignItems = 'center';
-    wrapper.style.gap = '8px';
-
-    const art = document.createElement('pre');
-    art.style.margin = '0';
-    art.style.fontFamily = 'monospace';
-    art.style.fontSize = '10px';
-    art.style.lineHeight = '1.2';
-    art.textContent = randomPlaceholderAscii();
-
-    const word = document.createElement('span');
-    word.textContent = randomPlaceholderWord();
-
-    wrapper.appendChild(art);
-    wrapper.appendChild(word);
-    return wrapper;
+    const label = document.createElement('span');
+    label.textContent = 'empty';
+    return label;
 }
 
 // How long to wait on a single asset before giving up on it — mobile browsers
